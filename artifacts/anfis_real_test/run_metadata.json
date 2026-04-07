@@ -1,0 +1,53 @@
+{
+  "run_at": "2026-04-07T01:14:44.269868Z",
+  "dataset": "Folds5x2_pp.xlsx",
+  "seed": 42,
+  "n_samples": 9568,
+  "split": {
+    "train": 6697,
+    "val": 1435,
+    "test": 1436
+  },
+  "best_cfg": {
+    "mfs": [
+      3,
+      2,
+      2,
+      2
+    ],
+    "ridge": 1e-05
+  },
+  "best_val_rmse": 4.4748466348072675,
+  "metrics_test": {
+    "mse": 17.223024034450418,
+    "rmse": 4.150063136200511,
+    "mae": 3.322861911713237,
+    "mape": 0.7325311071097884,
+    "r2": 0.9398465864138318
+  },
+  "scaler": {
+    "x_mean": [
+      19.607060993605543,
+      54.1902754549929,
+      1013.2366674864746,
+      73.3257267584846
+    ],
+    "x_std": [
+      7.459546649902353,
+      12.734903614350472,
+      5.9586242858856835,
+      14.560543994550933
+    ],
+    "y_mean": 454.47142892277424,
+    "y_std": 17.089400674689937
+  },
+  "artifacts": {
+    "model_pkl": "build/anfis_real_test/anfis_model_state.pkl",
+    "model_json": "build/anfis_real_test/anfis_model_state.json",
+    "predictions_csv": "build/anfis_real_test/test_predictions.csv"
+  },
+  "history": {
+    "epochs_ran": 120,
+    "best_train_loss": 0.062010704739512146
+  }
+}
